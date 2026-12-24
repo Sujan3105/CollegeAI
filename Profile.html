@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Profile - CollegeAI</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="Profile.css">
+    <link rel="stylesheet" href="Sidebar.css">
+</head>
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+
+    
+<aside class="sidebar">
+
+    <!-- BRAND -->
+    <div class="brand">
+        <div class="brand-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <span>CollegeAI</span>
+    </div>
+
+    <!-- USER -->
+    <div class="sidebar-user">
+        <div class="user-avatar">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div>
+            <h3 id="sidebarUserName">Student</h3>
+            <p>Student</p>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="sidebar-nav">
+
+        <a href="Dashboard.html" class="nav-item">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="Chat.html" class="nav-item">
+            <i class="fa-regular fa-comments"></i>
+            <span>Chat</span>
+        </a>
+
+        <a href="Departments.html" class="nav-item">
+            <i class="fa-solid fa-building-columns"></i>
+            <span>Departments</span>
+        </a>
+
+        <a href="Admission.html" class="nav-item">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Admission</span>
+        </a>
+
+        <a href="About.html" class="nav-item">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>About Us</span>
+        </a>
+
+        <a href="Profile.html" class="nav-item active">
+            <i class="fa-regular fa-user"></i>
+            <span>Profile</span>
+        </a>
+
+        <a href="#" class="nav-item logout" id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Logout</span>
+        </a>
+
+    </nav>
+
+</aside>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main-content">
+
+        <header class="top-header">
+
+            <div>
+                <h1>My Profile</h1>
+                <p>Manage your CollegeAI account information</p>
+            </div>
+
+            <div class="header-icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+        </header>
+
+
+        <!-- ================= PROFILE ================= -->
+
+        <section class="profile-container">
+
+            <!-- Profile Header -->
+
+            <div class="profile-header">
+
+                <div class="large-avatar">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+
+                <div class="profile-heading">
+
+                    <h2 id="profileName">
+                        Student
+                    </h2>
+
+                    <p id="profileEmail">
+                        student@example.com
+                    </p>
+
+                    <span class="student-badge">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        Student Account
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Account Information -->
+
+            <div class="profile-card">
+
+                <div class="card-title">
+
+                    <i class="fa-solid fa-user-circle"></i>
+
+                    <div>
+                        <h3>Personal Information</h3>
+                        <p>Your registered account details</p>
+                    </div>
+
+                </div>
+
+
+                <div class="info-grid">
+
+                    <div class="info-item">
+
+                        <label>
+                            <i class="fa-solid fa-user"></i>
+                            Full Name
+                        </label>
+
+                        <div id="infoName">
+                            Student
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-item">
+
+                        <label>
+                            <i class="fa-solid fa-envelope"></i>
+                            Email Address
+                        </label>
+
+                        <div id="infoEmail">
+                            student@example.com
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-item">
+
+                        <label>
+                            <i class="fa-solid fa-user-tag"></i>
+                            Account Type
+                        </label>
+
+                        <div>
+                            Student
+                        </div>
+
+                    </div>
+
+
+                    <div class="info-item">
+
+                        <label>
+                            <i class="fa-solid fa-building-columns"></i>
+                            College
+                        </label>
+
+                        <div>
+                            Gujarat Institude Of Technology
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Account Status -->
+
+            <div class="profile-card">
+
+                <div class="card-title">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <div>
+                        <h3>Account Status</h3>
+                        <p>Your CollegeAI account status</p>
+                    </div>
+
+                </div>
+
+
+                <div class="status-box">
+
+                    <div class="status-icon">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+                    <div>
+                        <h4>Account Active</h4>
+                        <p>Your account is active and ready to use.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Quick Actions -->
+
+            <div class="profile-card">
+
+                <div class="card-title">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                    <div>
+                        <h3>Quick Actions</h3>
+                        <p>Access important CollegeAI features</p>
+                    </div>
+
+                </div>
+
+
+                <div class="quick-actions">
+
+                    <a href="Chat.html" class="action-btn">
+
+                        <i class="fa-solid fa-comments"></i>
+
+                        <div>
+                            <strong>Ask AI</strong>
+                            <span>Ask your college questions</span>
+                        </div>
+
+                    </a>
+
+
+                    <a href="Departments.html" class="action-btn">
+
+                        <i class="fa-solid fa-building"></i>
+
+                        <div>
+                            <strong>Departments</strong>
+                            <span>Explore college departments</span>
+                        </div>
+
+                    </a>
+
+
+                    <a href="Admission.html" class="action-btn">
+
+                        <i class="fa-solid fa-file-signature"></i>
+
+                        <div>
+                            <strong>Admission</strong>
+                            <span>View admission information</span>
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="Profile.js"></script>
+
+</body>
+
+</html>

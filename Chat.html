@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Chatbot - CollegeAI</title>
+
+    <link rel="stylesheet" href="Chat.css">
+    <link rel="stylesheet" href="Sidebar.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+
+        
+<aside class="sidebar">
+
+    <!-- BRAND -->
+    <div class="brand">
+        <div class="brand-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <span>CollegeAI</span>
+    </div>
+
+    <!-- USER -->
+    <div class="sidebar-user">
+        <div class="user-avatar">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div>
+            <h3 id="sidebarUserName">Student</h3>
+            <p>Student</p>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="sidebar-nav">
+
+        <a href="Dashboard.html" class="nav-item">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="Chat.html" class="nav-item active">
+            <i class="fa-regular fa-comments"></i>
+            <span>Chat</span>
+        </a>
+
+        <!-- CHAT HISTORY - ONLY CHAT PAGE -->
+
+        <div class="chat-history-section">
+
+            <div class="history-heading">
+                <h3>My Conversations</h3>
+            </div>
+
+            <button type="button"
+                    class="new-chat-btn"
+                    id="newChatBtn">
+                <i class="fa-solid fa-plus"></i>
+                <span>New Chat</span>
+            </button>
+
+            <div class="previous-chats">
+
+                <button type="button"
+                        class="previous-chats-toggle"
+                        id="previousChatsBtn">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                    <span>Previous Chats</span>
+
+                    <i class="fa-solid fa-chevron-down"
+                       id="historyArrow"></i>
+                </button>
+
+                <div id="previousChatsList" style="display: none;">
+                    <p class="no-chats">
+                        Click Previous Chats to view history.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- DEPARTMENTS -->
+        <a href="Departments.html" class="nav-item">
+            <i class="fa-solid fa-building-columns"></i>
+            <span>Departments</span>
+        </a>
+
+        <!-- ADMISSION -->
+        <a href="Admission.html" class="nav-item">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Admission</span>
+        </a>
+
+        <!-- ABOUT US -->
+        <a href="About.html" class="nav-item">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>About Us</span>
+        </a>
+
+        <!-- PROFILE -->
+        <a href="Profile.html" class="nav-item">
+            <i class="fa-regular fa-user"></i>
+            <span>Profile</span>
+        </a>
+
+        <!-- LOGOUT -->
+        <a href="#" class="nav-item logout" id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Logout</span>
+        </a>
+
+    </nav>
+
+</aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- HEADER -->
+
+            <header class="top-header">
+
+                <div>
+                    <h1>AI Chatbot</h1>
+                    <p>Ask anything about your college</p>
+                </div>
+
+                <div class="notification">
+                    <i class="fa-regular fa-bell"></i>
+                    <span></span>
+                </div>
+
+            </header>
+
+            <!-- CHAT CONTAINER -->
+
+            <section class="chat-container">
+
+                <!-- CHAT HEADER -->
+
+                <div class="chat-header">
+
+                    <div class="bot-avatar">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+
+                    <div>
+                        <h2>CollegeAI Assistant</h2>
+
+                        <p>
+                            <span class="online-dot"></span>
+                            Online • Ready to help
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- BLANK CHAT MESSAGES AREA -->
+
+                <div class="chat-messages" id="chatMessages">
+                </div>
+
+                <!-- QUICK QUESTIONS -->
+
+                <div class="quick-questions">
+
+                    <p>Quick Questions</p>
+
+                    <div class="quick-buttons">
+
+                        <button data-question="What is the admission process?">
+                            <i class="fa-solid fa-user-plus"></i>
+                            Admission Process
+                        </button>
+
+                        <button data-question="What departments are available?">
+                            <i class="fa-solid fa-building-columns"></i>
+                            Departments
+                        </button>
+
+                        <button data-question="What courses are available?">
+                            <i class="fa-solid fa-book"></i>
+                            Courses
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- CHAT INPUT -->
+
+                <div class="chat-input-area">
+
+                    <input
+                        type="text"
+                        id="chatInput"
+                        placeholder="Ask me anything about the college..."
+                        autocomplete="off"
+                    >
+
+                    <button type="button" id="sendBtn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+
+                </div>
+
+                <p class="chat-note">
+                    CollegeAI can help you with general college enquiries.
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+
+    <script src="Chat.js"></script>
+
+</body>
+</html>

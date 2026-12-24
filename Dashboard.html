@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - CollegeAI</title>
+
+    <link rel="stylesheet" href="Dashboard.css">
+    <link rel="stylesheet" href="Sidebar.css">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    
+<aside class="sidebar">
+
+    <!-- BRAND -->
+    <div class="brand">
+        <div class="brand-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <span>CollegeAI</span>
+    </div>
+
+    <!-- USER -->
+    <div class="sidebar-user">
+        <div class="user-avatar">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div>
+            <h3 id="sidebarUserName">Student</h3>
+            <p>Student</p>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="sidebar-nav">
+
+        <a href="Dashboard.html" class="nav-item active">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="Chat.html" class="nav-item">
+            <i class="fa-regular fa-comments"></i>
+            <span>Chat</span>
+        </a>
+
+        <a href="Departments.html" class="nav-item">
+            <i class="fa-solid fa-building-columns"></i>
+            <span>Departments</span>
+        </a>
+
+        <a href="Admission.html" class="nav-item">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Admission</span>
+        </a>
+
+        <a href="About.html" class="nav-item">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>About Us</span>
+        </a>
+
+        <a href="Profile.html" class="nav-item">
+            <i class="fa-regular fa-user"></i>
+            <span>Profile</span>
+        </a>
+
+        <a href="#" class="nav-item logout" id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Logout</span>
+        </a>
+
+    </nav>
+
+</aside>
+
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="main-content">
+
+        <!-- Top Header -->
+
+        <header class="top-header">
+
+            <div>
+                <h1 id="pageTitle">Dashboard</h1>
+            </div>
+
+            <button class="notification-btn">
+                <i class="fa-regular fa-bell"></i>
+                <span></span>
+            </button>
+
+        </header>
+
+
+        <!-- ================= HOME ================= -->
+
+        <section id="homePage" class="page-section active-page">
+
+            <div class="welcome-section">
+
+                <div class="welcome-text">
+
+                    <h2>
+                        Hello, <span id="welcomeUserName">Student</span>!
+                        <span class="wave">👋</span>
+                    </h2>
+
+                    <p>
+                        Welcome to AI Chatbot for College Inquiry
+                    </p>
+
+                </div>
+
+                <div class="robot">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+            </div>
+
+
+            <!-- Chat Search -->
+
+            <div class="chat-box" id="dashboardChatBox">
+
+    <div class="chat-input-area">
+
+    <input
+        type="text"
+        id="dashboardQuestion"
+        placeholder="Ask me anything about the college..."
+    >
+
+    <button id="dashboardAskBt">
+        <i class="fa-solid fa-paper-plane"></i>
+    </button>
+</div>
+
+
+            <div class="feature-grid">
+
+    <!-- ================= ADMISSION ================= -->
+    <div class="feature-card dashboard-link"
+         onclick="window.location.href='Admission.html'">
+
+        <div class="feature-icon admission-icon">
+            <i class="fa-solid fa-user-plus"></i>
+        </div>
+
+        <div>
+            <h3>Admission</h3>
+            <p>Get information about admission</p>
+        </div>
+
+    </div>
+
+
+    <!-- ================= DEPARTMENTS ================= -->
+    <div class="feature-card dashboard-link"
+         onclick="window.location.href='Departments.html'">
+
+        <div class="feature-icon department-icon">
+            <i class="fa-solid fa-building-columns"></i>
+        </div>
+
+        <div>
+            <h3>Departments</h3>
+            <p>Explore college departments</p>
+        </div>
+
+    </div>
+
+
+    <!-- ================= AI CHAT ================= -->
+    <div class="feature-card dashboard-link"
+         onclick="window.location.href='Chat.html'">
+
+        <div class="feature-icon chat-icon">
+            <i class="fa-regular fa-comments"></i>
+        </div>
+
+        <div>
+            <h3>AI Chat</h3>
+            <p>Ask your college questions</p>
+        </div>
+
+    </div>
+
+
+    <!-- ================= ABOUT US ================= -->
+    <div class="feature-card dashboard-link"
+         onclick="window.location.href='About.html'">
+
+        <div class="feature-icon about-icon">
+            <i class="fa-solid fa-circle-info"></i>
+        </div>
+
+        <div>
+            <h3>About Us</h3>
+            <p>Learn about CollegeAI</p>
+        </div>
+
+    </div>
+
+</div>
+        <!-- ================= CHAT ================= -->
+
+        <section id="chatPage" class="page-section">
+
+            <div class="content-card">
+
+                <div class="section-heading">
+                    <i class="fa-regular fa-comments"></i>
+
+                    <div>
+                        <h2>AI Chatbot</h2>
+                        <p>Ask anything about your college</p>
+                    </div>
+                </div>
+
+
+                <div class="chat-interface">
+
+                    <div class="bot-message">
+                        <div class="message-icon">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+
+                        <div>
+                            <strong>CollegeAI</strong>
+                            <p>
+                                Hello! How can I help you with your college enquiry?
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="chat-input-area">
+
+                        <input
+    type="text"
+    id="dashboardChatInput"
+    placeholder="Ask me anything about the college..."
+>
+
+<button id="dashboardChatSendBtn" type="button">
+    <i class="fa-solid fa-paper-plane"></i>
+</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= DEPARTMENTS ================= -->
+
+        <section id="departmentsPage" class="page-section">
+
+            <div class="content-card">
+
+                <div class="section-heading">
+                    <i class="fa-solid fa-building-columns"></i>
+
+                    <div>
+                        <h2>Departments</h2>
+                        <p>Explore our college departments</p>
+                    </div>
+                </div>
+
+
+                <div class="department-grid">
+
+                    <div class="department-card">
+                        <i class="fa-solid fa-laptop-code"></i>
+                        <h3>Computer Science</h3>
+                        <p>Computer and technology related programs.</p>
+                    </div>
+
+                    <div class="department-card">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Information Technology</h3>
+                        <p>Information technology and software programs.</p>
+                    </div>
+
+                    <div class="department-card">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <h3>Commerce</h3>
+                        <p>Commerce and business related programs.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ADMISSION ================= -->
+
+        <section id="admissionPage" class="page-section">
+
+            <div class="content-card">
+
+                <div class="section-heading">
+                    <i class="fa-solid fa-user-plus"></i>
+
+                    <div>
+                        <h2>Admission</h2>
+                        <p>College admission information</p>
+                    </div>
+                </div>
+
+
+                <div class="info-box">
+
+                    <h3>Admission Enquiry</h3>
+
+                    <p>
+                        Get information about admission process,
+                        eligibility, required documents and courses.
+                    </p>
+
+                    <button class="primary-btn" id="admissionChatBtn">
+                        Ask AI About Admission
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section id="aboutPage" class="page-section">
+
+            <div class="content-card">
+
+                <div class="section-heading">
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <div>
+                        <h2>About CollegeAI</h2>
+                        <p>AI Chatbot for College Inquiry</p>
+                    </div>
+                </div>
+
+
+                <div class="about-content">
+
+                    <div class="about-icon-large">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+
+                    <h2>Welcome to CollegeAI</h2>
+
+                    <p>
+                        CollegeAI is an AI-powered college enquiry
+                        application designed to help students quickly
+                        find information about college services,
+                        departments, admission and other enquiries.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PROFILE ================= -->
+
+        <section id="profilePage" class="page-section">
+
+            <div class="content-card">
+
+                <div class="section-heading">
+                    <i class="fa-regular fa-user"></i>
+
+                    <div>
+                        <h2>My Profile</h2>
+                        <p>Your CollegeAI account information</p>
+                    </div>
+                </div>
+
+
+                <div class="profile-card">
+
+                    <div class="profile-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+
+                    <div class="profile-details">
+
+                        <div>
+                            <label>Name</label>
+                            <h3 id="profileName">Student</h3>
+                        </div>
+
+                        <div>
+                            <label>Email</label>
+                            <h3 id="profileEmail">student@example.com</h3>
+                        </div>
+
+                        <div>
+                            <label>Account Type</label>
+                            <h3>Student</h3>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="Dashboard.js"></script>
+
+</body>
+</html>

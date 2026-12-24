@@ -1,0 +1,428 @@
+
+/* =====================================
+   COLLEGEAI - COMMON SIDEBAR DESIGN
+===================================== */
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    width: 250px;
+    height: 100vh;
+
+    background: #ffffff;
+    border-right: 1px solid #e4e9f2;
+
+    padding: 25px 18px;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+/* SCROLLBAR */
+
+.sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #dce5f2;
+    border-radius: 10px;
+}
+
+/* BRAND */
+
+.brand,
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 0 7px 22px;
+
+    border-bottom: 1px solid #eef1f5;
+
+    font-size: 22px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.brand-icon,
+.logo-icon {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 12px;
+
+    background: #e8f1ff;
+    color: #1769e0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+/* USER */
+
+.sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 22px 5px;
+
+    border-bottom: 1px solid #eef1f5;
+
+    margin-bottom: 12px;
+}
+
+.user-avatar,
+.user-icon {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: #e8f1ff;
+    color: #1769e0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.sidebar-user h3,
+.sidebar-user h4,
+.user-info h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+
+    margin-bottom: 3px;
+}
+
+.sidebar-user p,
+.sidebar-user span {
+    font-size: 12px;
+    color: #7b8794;
+}
+
+/* NAVIGATION */
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    padding: 5px 0;
+}
+
+.sidebar-nav a,
+.sidebar-bottom a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 13px 14px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    color: #52606d;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+.sidebar-nav a i,
+.sidebar-bottom a i {
+    width: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.sidebar-nav a:hover,
+.sidebar-bottom a:hover {
+    background: #f0f5ff;
+    color: #1769e0;
+}
+
+/* ACTIVE MENU */
+
+.sidebar-nav a.active {
+    background: #e5f0ff;
+    color: #1769e0;
+}
+
+/* LOGOUT */
+
+.sidebar-nav a.logout,
+.sidebar-bottom a.logout {
+    color: #d9534f;
+    margin-top: 15px;
+}
+
+.sidebar-nav a.logout:hover,
+.sidebar-bottom a.logout:hover {
+    background: #fff1f1;
+    color: #d9534f;
+}
+
+/* MAIN CONTENT ALIGNMENT */
+
+.main-content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    min-height: 100vh;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        margin-left: 210px;
+        width: calc(100% - 210px);
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+/* =====================================
+   COLLEGEAI - COMMON SIDEBAR DESIGN
+===================================== */
+
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    width: 250px;
+    height: 100vh;
+
+    background: #ffffff;
+    border-right: 1px solid #e4e9f2;
+
+    padding: 25px 18px;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+/* SCROLLBAR */
+
+.sidebar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #dce5f2;
+    border-radius: 10px;
+}
+
+/* BRAND */
+
+.brand,
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 0 7px 22px;
+
+    border-bottom: 1px solid #eef1f5;
+
+    font-size: 22px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.brand-icon,
+.logo-icon {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 12px;
+
+    background: #e8f1ff;
+    color: #1769e0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 21px;
+    flex-shrink: 0;
+}
+
+/* USER */
+
+.sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 22px 5px;
+
+    border-bottom: 1px solid #eef1f5;
+
+    margin-bottom: 12px;
+}
+
+.user-avatar,
+.user-icon {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: #e8f1ff;
+    color: #1769e0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.sidebar-user h3,
+.sidebar-user h4,
+.user-info h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+
+    margin-bottom: 3px;
+}
+
+.sidebar-user p,
+.sidebar-user span {
+    font-size: 12px;
+    color: #7b8794;
+}
+
+/* NAVIGATION */
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    padding: 5px 0;
+}
+
+.sidebar-nav a,
+.sidebar-bottom a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    padding: 13px 14px;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    color: #52606d;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+.sidebar-nav a i,
+.sidebar-bottom a i {
+    width: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.sidebar-nav a:hover,
+.sidebar-bottom a:hover {
+    background: #f0f5ff;
+    color: #1769e0;
+}
+
+/* ACTIVE MENU */
+
+.sidebar-nav a.active {
+    background: #e5f0ff;
+    color: #1769e0;
+}
+
+/* LOGOUT */
+
+.sidebar-nav a.logout,
+.sidebar-bottom a.logout {
+    color: #d9534f;
+    margin-top: 15px;
+}
+
+.sidebar-nav a.logout:hover,
+.sidebar-bottom a.logout:hover {
+    background: #fff1f1;
+    color: #d9534f;
+}
+
+/* MAIN CONTENT ALIGNMENT */
+
+.main-content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    min-height: 100vh;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        margin-left: 210px;
+        width: calc(100% - 210px);
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+    }
+}

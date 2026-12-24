@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Departments - CollegeAI</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Department CSS -->
+    <link rel="stylesheet" href="Departments.css">
+    <link rel="stylesheet" href="Sidebar.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- ================= SIDEBAR ================= -->
+
+        
+<aside class="sidebar">
+
+    <!-- BRAND -->
+    <div class="brand">
+        <div class="brand-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+        <span>CollegeAI</span>
+    </div>
+
+    <!-- USER -->
+    <div class="sidebar-user">
+        <div class="user-avatar">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div>
+            <h3 id="sidebarUserName">Student</h3>
+            <p>Student</p>
+        </div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <nav class="sidebar-nav">
+
+        <a href="Dashboard.html" class="nav-item">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="Chat.html" class="nav-item">
+            <i class="fa-regular fa-comments"></i>
+            <span>Chat</span>
+        </a>
+
+        <a href="Departments.html" class="nav-item active">
+            <i class="fa-solid fa-building-columns"></i>
+            <span>Departments</span>
+        </a>
+
+        <a href="Admission.html" class="nav-item">
+            <i class="fa-solid fa-user-plus"></i>
+            <span>Admission</span>
+        </a>
+
+        <a href="About.html" class="nav-item">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>About Us</span>
+        </a>
+
+        <a href="Profile.html" class="nav-item">
+            <i class="fa-regular fa-user"></i>
+            <span>Profile</span>
+        </a>
+
+        <a href="#" class="nav-item logout" id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            <span>Logout</span>
+        </a>
+
+    </nav>
+
+</aside>
+
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="main-content">
+
+            <!-- HEADER -->
+
+            <header class="top-header">
+
+                <div>
+                    <h1>Our Departments</h1>
+
+                    <p>
+                        Explore departments and courses offered at
+                        Gujarat Institude Of Technology.
+                    </p>
+                </div>
+
+                <div class="notification">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span></span>
+
+                </div>
+
+            </header>
+
+
+            <!-- ================= DEPARTMENT HEADING ================= -->
+
+            <section class="department-heading">
+
+                <div class="heading-icon">
+
+                    <i class="fa-solid fa-building-columns"></i>
+
+                </div>
+
+                <div>
+
+                    <h2>Explore Our Departments</h2>
+
+                    <p>
+                        Find the right department and learn more
+                        about its courses and faculty.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- ================= DEPARTMENT GRID ================= -->
+
+            <section class="department-grid">
+
+
+                <!-- COMPUTER ENGINEERING -->
+
+                <div class="department-card">
+
+                    <div class="department-icon computer">
+
+                        <i class="fa-solid fa-laptop-code"></i>
+
+                    </div>
+
+                    <div class="department-content">
+
+                        <h2>Computer Engineering</h2>
+
+                        <span class="department-code">
+                            CE
+                        </span>
+
+                        <p>
+                            Learn programming, software development,
+                            artificial intelligence, databases and
+                            modern computing technologies.
+                        </p>
+
+                        <button class="details-btn"
+                            data-department="computer">
+
+                            View Details
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- INFORMATION TECHNOLOGY -->
+
+                <div class="department-card">
+
+                    <div class="department-icon it">
+
+                        <i class="fa-solid fa-network-wired"></i>
+
+                    </div>
+
+                    <div class="department-content">
+
+                        <h2>Information Technology</h2>
+
+                        <span class="department-code">
+                            IT
+                        </span>
+
+                        <p>
+                            Explore information systems, web technologies,
+                            networking, databases and software applications.
+                        </p>
+
+                        <button class="details-btn"
+                            data-department="it">
+
+                            View Details
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ELECTRONICS & COMMUNICATION -->
+
+                <div class="department-card">
+
+                    <div class="department-icon ec">
+
+                        <i class="fa-solid fa-microchip"></i>
+
+                    </div>
+
+                    <div class="department-content">
+
+                        <h2>Electronics & Communication</h2>
+
+                        <span class="department-code">
+                            EC
+                        </span>
+
+                        <p>
+                            Study electronics, communication systems,
+                            embedded systems and modern electronic technology.
+                        </p>
+
+                        <button class="details-btn"
+                            data-department="ec">
+
+                            View Details
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MECHANICAL ENGINEERING -->
+
+                <div class="department-card">
+
+                    <div class="department-icon mechanical">
+
+                        <i class="fa-solid fa-gears"></i>
+
+                    </div>
+
+                    <div class="department-content">
+
+                        <h2>Mechanical Engineering</h2>
+
+                        <span class="department-code">
+                            ME
+                        </span>
+
+                        <p>
+                            Learn mechanical design, manufacturing,
+                            thermodynamics and engineering systems.
+                        </p>
+
+                        <button class="details-btn"
+                            data-department="mechanical">
+
+                            View Details
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CIVIL ENGINEERING -->
+
+                <div class="department-card">
+
+                    <div class="department-icon civil">
+
+                        <i class="fa-solid fa-helmet-safety"></i>
+
+                    </div>
+
+                    <div class="department-content">
+
+                        <h2>Civil Engineering</h2>
+
+                        <span class="department-code">
+                            CE
+                        </span>
+
+                        <p>
+                            Study construction, structural engineering,
+                            infrastructure and civil engineering systems.
+                        </p>
+
+                        <button class="details-btn"
+                            data-department="civil">
+
+                            View Details
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ELECTRICAL ENGINEERING -->
+
+                <div class="department-card">
+
+                    <div class="department-icon electrical">
+
+                        <i class="fa-solid fa-bolt"></i>
+
+                    </div>
+
+                    <div class="department-content">
+
+                        <h2>Electrical Engineering</h2>
+
+                        <span class="department-code">
+                            EE
+                        </span>
+
+                        <p>
+                            Explore electrical systems, power technology,
+                            circuits, machines and electrical applications.
+                        </p>
+
+                        <button class="details-btn"
+                            data-department="electrical">
+
+                            View Details
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- ================= DEPARTMENT MODAL ================= -->
+
+    <div class="modal-overlay" id="departmentModal">
+
+        <div class="department-modal">
+
+            <button class="close-modal" id="closeModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+            <div class="modal-icon" id="modalIcon">
+
+                <i class="fa-solid fa-building"></i>
+
+            </div>
+
+
+            <h2 id="modalTitle">
+                Department
+            </h2>
+
+
+            <span class="modal-code" id="modalCode">
+                --
+            </span>
+
+
+            <!-- COURSE -->
+
+            <div class="modal-section">
+
+                <h3>
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                    Course
+
+                </h3>
+
+                <p id="modalCourse">
+                    --
+                </p>
+
+            </div>
+
+
+            <!-- FACULTY -->
+
+            <div class="modal-section">
+
+                <h3>
+
+                    <i class="fa-solid fa-chalkboard-user"></i>
+
+                    Faculty
+
+                </h3>
+
+                <div id="modalFaculty">
+                    --
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="Departments.js"></script>
+
+</body>
+
+</html>

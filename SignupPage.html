@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Up - CollegeAI</title>
+
+    <link rel="stylesheet" href="SignupPage.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="signup-page">
+
+        <!-- LEFT SIDE -->
+        <div class="signup-left">
+
+            <div class="brand">
+                <i class="fa-solid fa-robot"></i>
+                <span>College<span>AI</span></span>
+            </div>
+
+            <div class="left-content">
+
+                <div class="robot-circle">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+
+                <h1>
+                    Welcome to
+                    <span>CollegeAI</span>
+                </h1>
+
+                <p>
+                    Create your account and get instant access
+                    to college information with our AI-powered
+                    assistant.
+                </p>
+
+                <div class="benefits">
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Ask college-related questions</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Explore departments and courses</span>
+                    </div>
+
+                    <div>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Get quick and easy information</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE -->
+        <div class="signup-right">
+
+            <div class="signup-card">
+
+                <div class="form-header">
+
+                    <h2>Create Account</h2>
+
+                    <p>
+                        Sign up to start using CollegeAI
+                    </p>
+
+                </div>
+
+
+                <form id="signupForm">
+
+                    <!-- Full Name -->
+                    <div class="input-group">
+
+                        <label for="fullName">
+                            Full Name
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-user"></i>
+
+                            <input
+                                type="text"
+                                id="fullName"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                            >
+
+                        </div>
+
+                        <small id="nameError"></small>
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="input-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-envelope"></i>
+
+                            <input
+                                type="email"
+                                id="email"
+                                placeholder="Enter your email"
+                                autocomplete="email"
+                            >
+
+                        </div>
+
+                        <small id="emailError"></small>
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="input-group">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="Create a password"
+                                autocomplete="new-password"
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="passwordToggle">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </button>
+
+                        </div>
+
+                        <small id="passwordError"></small>
+
+                    </div>
+
+
+                    <!-- Confirm Password -->
+                    <div class="input-group">
+
+                        <label for="confirmPassword">
+                            Confirm Password
+                        </label>
+
+                        <div class="input-box">
+
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                placeholder="Confirm your password"
+                                autocomplete="new-password"
+                            >
+
+                            <button
+                                type="button"
+                                class="password-toggle"
+                                id="confirmPasswordToggle">
+
+                                <i class="fa-solid fa-eye"></i>
+
+                            </button>
+
+                        </div>
+
+                        <small id="confirmPasswordError"></small>
+
+                    </div>
+
+
+                    <!-- Terms -->
+                    <div class="terms">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                        >
+
+                        <label for="terms">
+                            I agree to the
+                            <a href="#">Terms & Conditions</a>
+                        </label>
+
+                    </div>
+
+                    <small id="termsError"></small>
+
+
+                    <!-- Signup Button -->
+                    <button
+                        type="submit"
+                        class="signup-submit">
+
+                        Create Account
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+
+                    <!-- Login Link -->
+                    <div class="login-link">
+
+                        <span>
+                            Already have an account?
+                        </span>
+
+                        <a href="Login.html">
+                            Login
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="SignupPage.js"></script>
+
+</body>
+</html>

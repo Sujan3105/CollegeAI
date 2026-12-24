@@ -1,0 +1,986 @@
+/* =========================================
+   DEPARTMENTS PAGE
+   Gujarat Institude Of Technology
+========================================= */
+
+
+   /* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #f3f7ff;
+
+    color: #1f2937;
+
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.dashboard-container {
+    display: flex;
+
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar {
+    width: 250px;
+
+    background: #ffffff;
+
+    border-right: 1px solid #e4e9f2;
+
+    padding: 25px 18px;
+
+    position: fixed;
+
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    z-index: 100;
+}
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 5px 10px 25px;
+
+    font-size: 22px;
+
+    font-weight: 700;
+}
+
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #e8f1ff;
+
+    color: #1769e0;
+
+    border-radius: 12px;
+}
+
+
+/* =========================================
+   USER
+========================================= */
+
+.sidebar-user {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 15px 10px 25px;
+}
+
+
+.user-avatar {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: #e8f1ff;
+
+    color: #1769e0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+}
+
+
+.sidebar-user h3 {
+    font-size: 14px;
+
+    max-width: 145px;
+
+    line-height: 18px;
+}
+
+
+.sidebar-user p {
+    font-size: 12px;
+
+    color: #8b95a7;
+
+    margin-top: 3px;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.sidebar-nav {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+
+.nav-item {
+    text-decoration: none;
+
+    color: #4b5563;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 13px 14px;
+
+    border-radius: 10px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    transition: 0.2s;
+}
+
+
+.nav-item i {
+    width: 20px;
+
+    text-align: center;
+}
+
+
+.nav-item:hover {
+    background: #f0f6ff;
+
+    color: #1769e0;
+}
+
+
+.nav-item.active {
+    background: #e5f0ff;
+
+    color: #1769e0;
+}
+
+
+.nav-item.logout {
+    margin-top: 15px;
+
+    color: #d9534f;
+}
+
+
+.nav-item.logout:hover {
+    background: #fff1f1;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.main-content {
+    margin-left: 250px;
+
+    width: calc(100% - 250px);
+
+    min-height: 100vh;
+
+    padding: 28px 40px;
+
+    background: linear-gradient(
+        135deg,
+        #f4f8ff,
+        #eef5ff
+    );
+}
+
+
+/* =========================================
+   TOP HEADER
+========================================= */
+
+.top-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+
+.top-header h1 {
+    font-size: 30px;
+
+    margin-bottom: 6px;
+}
+
+
+.top-header p {
+    color: #718096;
+
+    font-size: 14px;
+}
+
+
+.notification {
+    width: 45px;
+    height: 45px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    box-shadow:
+        0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+.notification i {
+    font-size: 20px;
+
+    color: #536174;
+}
+
+
+.notification span {
+    position: absolute;
+
+    width: 7px;
+    height: 7px;
+
+    background: #ef4444;
+
+    border-radius: 50%;
+
+    top: 10px;
+    right: 10px;
+}
+
+
+/* =========================================
+   DEPARTMENT HEADING
+========================================= */
+
+.department-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    background: #ffffff;
+
+    border-radius: 16px;
+
+    padding: 20px 22px;
+
+    margin-bottom: 25px;
+
+    border: 1px solid #e8edf5;
+
+    box-shadow:
+        0 5px 20px rgba(38, 82, 130, 0.05);
+}
+
+
+.heading-icon {
+    width: 55px;
+    height: 55px;
+
+    border-radius: 14px;
+
+    background: #e5f0ff;
+
+    color: #1769e0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 23px;
+
+    flex-shrink: 0;
+}
+
+
+.department-heading h2 {
+    font-size: 19px;
+
+    margin-bottom: 5px;
+}
+
+
+.department-heading p {
+    color: #718096;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   DEPARTMENT GRID
+========================================= */
+
+.department-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+/* =========================================
+   DEPARTMENT CARD
+========================================= */
+
+.department-card {
+    background: #ffffff;
+
+    border: 1px solid #e4e9f2;
+
+    border-radius: 18px;
+
+    padding: 23px;
+
+    min-height: 325px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+
+.department-card::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    height: 4px;
+
+    background: #1769e0;
+}
+
+
+.department-card:hover {
+    transform: translateY(-5px);
+
+    border-color: #c8dcfa;
+
+    box-shadow:
+        0 12px 30px rgba(38, 82, 130, 0.10);
+}
+
+
+/* =========================================
+   DEPARTMENT ICON
+========================================= */
+
+.department-icon {
+    width: 60px;
+    height: 60px;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 25px;
+
+    margin-bottom: 18px;
+}
+
+
+.department-icon.computer {
+    background: #e8f1ff;
+    color: #1769e0;
+}
+
+
+.department-icon.it {
+    background: #e7f9ff;
+    color: #0891b2;
+}
+
+
+.department-icon.ec {
+    background: #fff3e8;
+    color: #ea580c;
+}
+
+
+.department-icon.mechanical {
+    background: #fff0f0;
+    color: #dc2626;
+}
+
+
+.department-icon.civil {
+    background: #edfff3;
+    color: #16a34a;
+}
+
+
+.department-icon.electrical {
+    background: #fff9df;
+    color: #d97706;
+}
+
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.department-content {
+    flex: 1;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+
+.department-content h2 {
+    font-size: 18px;
+
+    line-height: 1.35;
+
+    color: #1f2937;
+
+    margin-bottom: 8px;
+}
+
+
+.department-code {
+    display: inline-flex;
+
+    width: fit-content;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 4px 10px;
+
+    border-radius: 20px;
+
+    background: #f0f5fc;
+
+    color: #536174;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    margin-bottom: 13px;
+}
+
+
+.department-content p {
+    color: #718096;
+
+    font-size: 13px;
+
+    line-height: 1.65;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   DETAILS BUTTON
+========================================= */
+
+.details-btn {
+    width: 100%;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background: #1769e0;
+
+    color: white;
+
+    padding: 12px 15px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: auto;
+
+    transition: 0.2s;
+}
+
+
+.details-btn:hover {
+    background: #1257bd;
+
+    transform: translateY(-1px);
+}
+
+
+.details-btn i {
+    font-size: 12px;
+
+    transition: 0.2s;
+}
+
+
+.details-btn:hover i {
+    transform: translateX(4px);
+}
+
+
+/* =========================================
+   MODAL OVERLAY
+========================================= */
+
+.modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(15, 23, 42, 0.55);
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    z-index: 500;
+}
+
+
+.modal-overlay.active {
+    display: flex;
+}
+
+
+/* =========================================
+   MODAL
+========================================= */
+
+.department-modal {
+    width: 100%;
+
+    max-width: 600px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    padding: 35px;
+
+    position: relative;
+
+    box-shadow:
+        0 25px 60px rgba(15, 23, 42, 0.25);
+
+    animation: modalOpen 0.25s ease;
+}
+
+
+@keyframes modalOpen {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(15px)
+            scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+
+/* =========================================
+   CLOSE BUTTON
+========================================= */
+
+.close-modal {
+    position: absolute;
+
+    top: 17px;
+    right: 17px;
+
+    width: 36px;
+    height: 36px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #f3f4f6;
+
+    color: #4b5563;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+
+.close-modal:hover {
+    background: #fee2e2;
+
+    color: #dc2626;
+}
+
+
+/* =========================================
+   MODAL ICON
+========================================= */
+
+.modal-icon {
+    width: 65px;
+    height: 65px;
+
+    border-radius: 17px;
+
+    background: #e5f0ff;
+
+    color: #1769e0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 27px;
+
+    margin-bottom: 18px;
+}
+
+
+.department-modal > h2 {
+    color: #1f2937;
+
+    font-size: 25px;
+
+    margin-bottom: 7px;
+
+    padding-right: 40px;
+}
+
+
+.modal-code {
+    display: inline-block;
+
+    padding: 5px 11px;
+
+    background: #f0f5fc;
+
+    border-radius: 20px;
+
+    color: #536174;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   MODAL SECTIONS
+========================================= */
+
+.modal-section {
+    border-top: 1px solid #e5e9f0;
+
+    padding-top: 20px;
+
+    margin-top: 20px;
+}
+
+
+.modal-section h3 {
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    font-size: 15px;
+
+    color: #1f2937;
+
+    margin-bottom: 12px;
+}
+
+
+.modal-section h3 i {
+    color: #1769e0;
+}
+
+
+.modal-section > p {
+    color: #718096;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   FACULTY
+========================================= */
+
+.faculty-item {
+    background: #f7faff;
+
+    border: 1px solid #e4e9f2;
+
+    border-radius: 11px;
+
+    padding: 12px 14px;
+
+    margin-bottom: 10px;
+}
+
+
+.faculty-item:last-child {
+    margin-bottom: 0;
+}
+
+
+.faculty-name {
+    font-weight: 600;
+
+    font-size: 13px;
+
+    color: #1f2937;
+
+    margin-bottom: 4px;
+}
+
+
+.faculty-info {
+    font-size: 12px;
+
+    color: #718096;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .department-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .main-content {
+        padding: 25px;
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .sidebar {
+        display: none;
+    }
+
+
+    .main-content {
+        margin-left: 0;
+
+        width: 100%;
+
+        padding: 18px;
+    }
+
+
+    .top-header h1 {
+        font-size: 24px;
+    }
+
+
+    .top-header p {
+        font-size: 12px;
+    }
+
+
+    .department-heading {
+        align-items: flex-start;
+
+        padding: 18px;
+    }
+
+
+    .department-heading h2 {
+        font-size: 17px;
+    }
+
+
+    .department-grid {
+        grid-template-columns: 1fr;
+
+        gap: 17px;
+    }
+
+
+    .department-card {
+        min-height: auto;
+
+        padding: 22px;
+    }
+
+
+    .department-modal {
+        padding: 28px 20px;
+
+        border-radius: 17px;
+    }
+
+
+    .department-modal > h2 {
+        font-size: 21px;
+    }
+
+}
+
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .main-content {
+        padding: 14px;
+    }
+
+
+    .notification {
+        width: 40px;
+        height: 40px;
+    }
+
+
+    .department-heading {
+        gap: 10px;
+    }
+
+
+    .heading-icon {
+        width: 48px;
+        height: 48px;
+
+        font-size: 20px;
+    }
+
+}

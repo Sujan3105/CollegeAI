@@ -1,0 +1,487 @@
+/* ================= GENERAL ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #f5f6ff;
+
+    color: #172033;
+}
+
+
+/* ================= MAIN PAGE ================= */
+
+.signup-page {
+    min-height: 100vh;
+
+    display: flex;
+}
+
+
+/* ================= LEFT SIDE ================= */
+
+.signup-left {
+    width: 48%;
+
+    padding: 45px 7%;
+
+    background:
+        linear-gradient(
+            145deg,
+            #5b5ce2,
+            #7677ed
+        );
+
+    color: white;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+
+/* BRAND */
+
+.brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 23px;
+
+    font-weight: 700;
+}
+
+.brand i {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.brand span span {
+    color: #e2e2ff;
+}
+
+
+/* LEFT CONTENT */
+
+.left-content {
+    min-height: 75vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* ROBOT */
+
+.robot-circle {
+    width: 125px;
+    height: 125px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.16);
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+
+    margin-bottom: 30px;
+
+    font-size: 60px;
+
+    box-shadow:
+        0 20px 50px rgba(30, 30, 100, 0.2);
+}
+
+
+/* LEFT HEADING */
+
+.left-content h1 {
+    max-width: 450px;
+
+    font-size: 42px;
+
+    line-height: 1.15;
+
+    margin-bottom: 18px;
+}
+
+.left-content h1 span {
+    color: #e2e2ff;
+}
+
+
+/* LEFT DESCRIPTION */
+
+.left-content > p {
+    max-width: 500px;
+
+    color: #eeeeff;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+
+/* BENEFITS */
+
+.benefits {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 13px;
+
+    text-align: left;
+}
+
+.benefits div {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    font-size: 14px;
+}
+
+.benefits i {
+    color: #dfe0ff;
+}
+
+
+/* ================= RIGHT SIDE ================= */
+
+.signup-right {
+    width: 52%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px;
+}
+
+
+/* SIGNUP CARD */
+
+.signup-card {
+    width: 100%;
+
+    max-width: 500px;
+
+    padding: 40px;
+
+    background: #ffffff;
+
+    border: 1px solid #e6e8f0;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 20px 50px rgba(40, 45, 100, 0.08);
+}
+
+
+/* FORM HEADER */
+
+.form-header {
+    margin-bottom: 28px;
+}
+
+.form-header h2 {
+    font-size: 30px;
+
+    margin-bottom: 7px;
+}
+
+.form-header p {
+    color: #7b8497;
+
+    font-size: 14px;
+}
+
+
+/* ================= INPUT ================= */
+
+.input-group {
+    margin-bottom: 17px;
+}
+
+.input-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    color: #30384d;
+}
+
+
+.input-box {
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    padding: 0 14px;
+
+    border: 1px solid #dfe2eb;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    transition: 0.25s;
+}
+
+.input-box:focus-within {
+    border-color: #5b5ce2;
+
+    box-shadow:
+        0 0 0 3px rgba(91, 92, 226, 0.08);
+}
+
+.input-box > i {
+    color: #8a91a3;
+
+    font-size: 14px;
+}
+
+.input-box input {
+    width: 100%;
+
+    height: 100%;
+
+    border: none;
+
+    outline: none;
+
+    font-size: 14px;
+
+    color: #30384d;
+}
+
+.input-box input::placeholder {
+    color: #a3a9b7;
+}
+
+
+/* PASSWORD TOGGLE */
+
+.password-toggle {
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    color: #8a91a3;
+
+    font-size: 14px;
+}
+
+
+/* ERROR */
+
+.input-group small,
+#termsError {
+    display: block;
+
+    color: #e05252;
+
+    font-size: 11px;
+
+    margin-top: 5px;
+
+    min-height: 13px;
+}
+
+
+/* ================= TERMS ================= */
+
+.terms {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    margin: 5px 0 3px;
+
+    font-size: 12px;
+
+    color: #697386;
+}
+
+.terms input {
+    accent-color: #5b5ce2;
+}
+
+.terms a {
+    color: #5b5ce2;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+
+/* ================= BUTTON ================= */
+
+.signup-submit {
+    width: 100%;
+
+    height: 49px;
+
+    margin-top: 18px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #5b5ce2;
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.signup-submit:hover {
+    background: #4748c9;
+
+    transform: translateY(-1px);
+}
+
+.signup-submit i {
+    margin-left: 8px;
+}
+
+
+/* ================= LOGIN ================= */
+
+.login-link {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    margin-top: 22px;
+
+    font-size: 13px;
+
+    color: #7b8497;
+}
+
+.login-link a {
+    color: #5b5ce2;
+
+    text-decoration: none;
+
+    font-weight: 700;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 850px) {
+
+    .signup-page {
+        flex-direction: column;
+    }
+
+    .signup-left {
+        width: 100%;
+
+        padding: 30px 7%;
+    }
+
+    .left-content {
+        min-height: auto;
+
+        padding: 60px 0;
+    }
+
+    .left-content h1 {
+        font-size: 34px;
+    }
+
+    .signup-right {
+        width: 100%;
+
+        padding: 30px 20px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .signup-card {
+        padding: 25px 20px;
+    }
+
+    .left-content {
+        padding: 40px 0;
+    }
+
+    .robot-circle {
+        width: 95px;
+        height: 95px;
+
+        font-size: 45px;
+    }
+
+    .left-content h1 {
+        font-size: 30px;
+    }
+}
