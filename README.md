@@ -102,4 +102,5 @@ The project uses a local AI model to understand student questions and provide re
 ## GitHub Repository
 
 https://github.com/Sujan3105/CollegeAI
+
 Created By : Pathan Sujan
